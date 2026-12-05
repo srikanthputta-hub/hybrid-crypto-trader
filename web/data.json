@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:51:56.375625+00:00",
+  "generated_at": "2026-12-05T00:02:14.970457+00:00",
   "mode": "paper",
   "exchange_id": "kraken",
   "symbols": [
@@ -30,17 +30,17 @@
       "id": "boss",
       "label": "CEO / Orchestrator",
       "model_tier": "opus",
-      "status": "idle",
-      "last_active": "2026-12-04T23:51:56.138692+00:00",
-      "detail": "Idle \u2014 waiting for the next scheduled cycle"
+      "status": "working",
+      "last_active": "2026-12-05T00:02:14.734797+00:00",
+      "detail": "Coordinating 1 active role(s) this cycle"
     },
     {
       "id": "market_analyst",
       "label": "Market Analyst",
       "model_tier": "sonnet",
-      "status": "idle",
-      "last_active": "2026-12-04T00:01:49.976092+00:00",
-      "detail": "XTZ/USD: checked, nothing worth trading"
+      "status": "working",
+      "last_active": "2026-12-05T00:02:14.734797+00:00",
+      "detail": "XTZ/USD: found a MOMENTUM setup (bearish)"
     },
     {
       "id": "trade_strategist",
@@ -87,6 +87,12 @@
   "pending": [],
   "signal_history": [
     {
+      "timestamp": "2026-12-05T00:02:14.669908+00:00",
+      "symbol": "ALGO/USD",
+      "kind": "rejected",
+      "summary": "Skipped \u2014 daily trend not confirmed bullish (higher-timeframe filter)"
+    },
+    {
       "timestamp": "2026-12-04T00:01:49.923664+00:00",
       "symbol": "ALGO/USD",
       "kind": "rejected",
@@ -96,13 +102,6 @@
   "charts": {
     "BTC/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 64005.1,
-          "high": 64258.0,
-          "low": 62613.3,
-          "close": 63304.0
-        },
         {
           "time": 1783468800,
           "open": 63319.7,
@@ -1145,18 +1144,18 @@
           "high": 59557.2,
           "low": 50731.9,
           "close": 52760.7
+        },
+        {
+          "time": 1796342400,
+          "open": 52760.7,
+          "high": 53518.3,
+          "low": 42500.0,
+          "close": 45432.7
         }
       ]
     },
     "ETH/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 1798.49,
-          "high": 1810.52,
-          "low": 1756.4,
-          "close": 1769.69
-        },
         {
           "time": 1783468800,
           "open": 1769.7,
@@ -2199,18 +2198,18 @@
           "high": 1668.91,
           "low": 1475.48,
           "close": 1611.36
+        },
+        {
+          "time": 1796342400,
+          "open": 1611.6,
+          "high": 1624.09,
+          "low": 1317.29,
+          "close": 1411.45
         }
       ]
     },
     "XRP/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 1.1444,
-          "high": 1.15078,
-          "low": 1.1072,
-          "close": 1.11123
-        },
         {
           "time": 1783468800,
           "open": 1.11159,
@@ -3253,18 +3252,18 @@
           "high": 0.9336,
           "low": 0.83473,
           "close": 0.84927
+        },
+        {
+          "time": 1796342400,
+          "open": 0.84963,
+          "high": 0.87127,
+          "low": 0.65,
+          "close": 0.73479
         }
       ]
     },
     "SOL/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 81.9,
-          "high": 82.73,
-          "low": 80.3,
-          "close": 80.5
-        },
         {
           "time": 1783468800,
           "open": 80.53,
@@ -4307,18 +4306,18 @@
           "high": 71.44,
           "low": 62.35,
           "close": 68.65
+        },
+        {
+          "time": 1796342400,
+          "open": 68.68,
+          "high": 69.74,
+          "low": 53.0,
+          "close": 57.55
         }
       ]
     },
     "ADA/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 0.184105,
-          "high": 0.184942,
-          "low": 0.1733,
-          "close": 0.174365
-        },
         {
           "time": 1783468800,
           "open": 0.174702,
@@ -5361,18 +5360,18 @@
           "high": 0.145729,
           "low": 0.132163,
           "close": 0.140517
+        },
+        {
+          "time": 1796342400,
+          "open": 0.14062,
+          "high": 0.142751,
+          "low": 0.1111,
+          "close": 0.121283
         }
       ]
     },
     "DOGE/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 0.0766145,
-          "high": 0.0769761,
-          "low": 0.0735375,
-          "close": 0.0741044
-        },
         {
           "time": 1783468800,
           "open": 0.0740984,
@@ -6415,18 +6414,18 @@
           "high": 0.0582258,
           "low": 0.0525,
           "close": 0.0562829
+        },
+        {
+          "time": 1796342400,
+          "open": 0.0563386,
+          "high": 0.0574864,
+          "low": 0.0431,
+          "close": 0.0470066
         }
       ]
     },
     "AVAX/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 6.93,
-          "high": 6.942,
-          "low": 6.648,
-          "close": 6.685
-        },
         {
           "time": 1783468800,
           "open": 6.679,
@@ -7469,18 +7468,18 @@
           "high": 6.448,
           "low": 5.78,
           "close": 6.225
+        },
+        {
+          "time": 1796342400,
+          "open": 6.23,
+          "high": 6.323,
+          "low": 5.0,
+          "close": 5.434
         }
       ]
     },
     "LINK/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 8.01666,
-          "high": 8.06192,
-          "low": 7.79073,
-          "close": 7.84485
-        },
         {
           "time": 1783468800,
           "open": 7.86101,
@@ -8523,18 +8522,18 @@
           "high": 8.93248,
           "low": 8.1392,
           "close": 8.58917
+        },
+        {
+          "time": 1796342400,
+          "open": 8.58568,
+          "high": 8.72352,
+          "low": 7.05,
+          "close": 7.65976
         }
       ]
     },
     "BNB/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 585.61,
-          "high": 587.31,
-          "low": 574.98,
-          "close": 576.52
-        },
         {
           "time": 1783468800,
           "open": 575.97,
@@ -9577,18 +9576,18 @@
           "high": 563.5,
           "low": 498.9,
           "close": 517.83
+        },
+        {
+          "time": 1796342400,
+          "open": 518.44,
+          "high": 525.48,
+          "low": 397.45,
+          "close": 429.96
         }
       ]
     },
     "LTC/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 44.82,
-          "high": 44.96,
-          "low": 43.65,
-          "close": 43.86
-        },
         {
           "time": 1783468800,
           "open": 43.9,
@@ -10631,18 +10630,18 @@
           "high": 41.85,
           "low": 38.18,
           "close": 40.04
+        },
+        {
+          "time": 1796342400,
+          "open": 40.08,
+          "high": 40.52,
+          "low": 31.21,
+          "close": 33.68
         }
       ]
     },
     "DOT/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 0.8853,
-          "high": 0.8864,
-          "low": 0.8398,
-          "close": 0.8497
-        },
         {
           "time": 1783468800,
           "open": 0.8512,
@@ -11685,18 +11684,18 @@
           "high": 0.6723,
           "low": 0.5827,
           "close": 0.6383
+        },
+        {
+          "time": 1796342400,
+          "open": 0.6385,
+          "high": 0.6412,
+          "low": 0.4638,
+          "close": 0.5075
         }
       ]
     },
     "ATOM/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 1.6014,
-          "high": 1.6097,
-          "low": 1.5634,
-          "close": 1.5715
-        },
         {
           "time": 1783468800,
           "open": 1.5718,
@@ -12739,18 +12738,18 @@
           "high": 1.1698,
           "low": 1.05,
           "close": 1.1171
+        },
+        {
+          "time": 1796342400,
+          "open": 1.1154,
+          "high": 1.1248,
+          "low": 0.8823,
+          "close": 0.944
         }
       ]
     },
     "ALGO/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 0.08852,
-          "high": 0.08852,
-          "low": 0.08567,
-          "close": 0.08607
-        },
         {
           "time": 1783468800,
           "open": 0.08613,
@@ -13793,18 +13792,18 @@
           "high": 0.11586,
           "low": 0.07799,
           "close": 0.09378
+        },
+        {
+          "time": 1796342400,
+          "open": 0.09397,
+          "high": 0.10946,
+          "low": 0.08822,
+          "close": 0.10559
         }
       ]
     },
     "BCH/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 241.84,
-          "high": 244.87,
-          "low": 234.57,
-          "close": 239.5
-        },
         {
           "time": 1783468800,
           "open": 239.5,
@@ -14847,18 +14846,18 @@
           "high": 217.0,
           "low": 190.7,
           "close": 207.19
+        },
+        {
+          "time": 1796342400,
+          "open": 207.51,
+          "high": 209.22,
+          "low": 160.96,
+          "close": 172.3
         }
       ]
     },
     "XTZ/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 0.24846,
-          "high": 0.26017,
-          "low": 0.2423,
-          "close": 0.25418
-        },
         {
           "time": 1783468800,
           "open": 0.25608,
@@ -15901,18 +15900,18 @@
           "high": 0.22787,
           "low": 0.21039,
           "close": 0.21872
+        },
+        {
+          "time": 1796342400,
+          "open": 0.21812,
+          "high": 0.21862,
+          "low": 0.17661,
+          "close": 0.18638
         }
       ]
     },
     "SHIB/USD": {
       "candles": [
-        {
-          "time": 1783382400,
-          "open": 4.39e-06,
-          "high": 4.52e-06,
-          "low": 4.32e-06,
-          "close": 4.37e-06
-        },
         {
           "time": 1783468800,
           "open": 4.38e-06,
@@ -16955,6 +16954,13 @@
           "high": 3.64e-06,
           "low": 3.31e-06,
           "close": 3.5e-06
+        },
+        {
+          "time": 1796342400,
+          "open": 3.49e-06,
+          "high": 3.55e-06,
+          "low": 2.7e-06,
+          "close": 2.95e-06
         }
       ]
     }
@@ -16971,402 +16977,402 @@
     },
     "hourly": [
       {
-        "label": "00:00",
-        "start": "2026-12-03T23:51:56.375625+00:00",
-        "pnl": 0,
-        "trades": 0
-      },
-      {
         "label": "01:00",
-        "start": "2026-12-04T00:51:56.375625+00:00",
+        "start": "2026-12-04T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "02:00",
-        "start": "2026-12-04T01:51:56.375625+00:00",
+        "start": "2026-12-04T01:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "03:00",
-        "start": "2026-12-04T02:51:56.375625+00:00",
+        "start": "2026-12-04T02:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "04:00",
-        "start": "2026-12-04T03:51:56.375625+00:00",
+        "start": "2026-12-04T03:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "05:00",
-        "start": "2026-12-04T04:51:56.375625+00:00",
+        "start": "2026-12-04T04:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "06:00",
-        "start": "2026-12-04T05:51:56.375625+00:00",
+        "start": "2026-12-04T05:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "07:00",
-        "start": "2026-12-04T06:51:56.375625+00:00",
+        "start": "2026-12-04T06:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "08:00",
-        "start": "2026-12-04T07:51:56.375625+00:00",
+        "start": "2026-12-04T07:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "09:00",
-        "start": "2026-12-04T08:51:56.375625+00:00",
+        "start": "2026-12-04T08:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "10:00",
-        "start": "2026-12-04T09:51:56.375625+00:00",
+        "start": "2026-12-04T09:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "11:00",
-        "start": "2026-12-04T10:51:56.375625+00:00",
+        "start": "2026-12-04T10:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "12:00",
-        "start": "2026-12-04T11:51:56.375625+00:00",
+        "start": "2026-12-04T11:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "13:00",
-        "start": "2026-12-04T12:51:56.375625+00:00",
+        "start": "2026-12-04T12:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "14:00",
-        "start": "2026-12-04T13:51:56.375625+00:00",
+        "start": "2026-12-04T13:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "15:00",
-        "start": "2026-12-04T14:51:56.375625+00:00",
+        "start": "2026-12-04T14:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "16:00",
-        "start": "2026-12-04T15:51:56.375625+00:00",
+        "start": "2026-12-04T15:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "17:00",
-        "start": "2026-12-04T16:51:56.375625+00:00",
+        "start": "2026-12-04T16:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "18:00",
-        "start": "2026-12-04T17:51:56.375625+00:00",
+        "start": "2026-12-04T17:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "19:00",
-        "start": "2026-12-04T18:51:56.375625+00:00",
+        "start": "2026-12-04T18:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "20:00",
-        "start": "2026-12-04T19:51:56.375625+00:00",
+        "start": "2026-12-04T19:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "21:00",
-        "start": "2026-12-04T20:51:56.375625+00:00",
+        "start": "2026-12-04T20:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "22:00",
-        "start": "2026-12-04T21:51:56.375625+00:00",
+        "start": "2026-12-04T21:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "23:00",
-        "start": "2026-12-04T22:51:56.375625+00:00",
+        "start": "2026-12-04T22:02:14.970457+00:00",
+        "pnl": 0,
+        "trades": 0
+      },
+      {
+        "label": "00:00",
+        "start": "2026-12-04T23:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       }
     ],
     "daily": [
       {
-        "label": "Nov 05",
-        "start": "2026-11-04T23:51:56.375625+00:00",
-        "pnl": 0,
-        "trades": 0
-      },
-      {
         "label": "Nov 06",
-        "start": "2026-11-05T23:51:56.375625+00:00",
+        "start": "2026-11-05T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 07",
-        "start": "2026-11-06T23:51:56.375625+00:00",
+        "start": "2026-11-06T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 08",
-        "start": "2026-11-07T23:51:56.375625+00:00",
+        "start": "2026-11-07T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 09",
-        "start": "2026-11-08T23:51:56.375625+00:00",
+        "start": "2026-11-08T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 10",
-        "start": "2026-11-09T23:51:56.375625+00:00",
+        "start": "2026-11-09T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 11",
-        "start": "2026-11-10T23:51:56.375625+00:00",
+        "start": "2026-11-10T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 12",
-        "start": "2026-11-11T23:51:56.375625+00:00",
+        "start": "2026-11-11T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 13",
-        "start": "2026-11-12T23:51:56.375625+00:00",
+        "start": "2026-11-12T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 14",
-        "start": "2026-11-13T23:51:56.375625+00:00",
+        "start": "2026-11-13T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 15",
-        "start": "2026-11-14T23:51:56.375625+00:00",
+        "start": "2026-11-14T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 16",
-        "start": "2026-11-15T23:51:56.375625+00:00",
+        "start": "2026-11-15T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 17",
-        "start": "2026-11-16T23:51:56.375625+00:00",
+        "start": "2026-11-16T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 18",
-        "start": "2026-11-17T23:51:56.375625+00:00",
+        "start": "2026-11-17T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 19",
-        "start": "2026-11-18T23:51:56.375625+00:00",
+        "start": "2026-11-18T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 20",
-        "start": "2026-11-19T23:51:56.375625+00:00",
+        "start": "2026-11-19T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 21",
-        "start": "2026-11-20T23:51:56.375625+00:00",
+        "start": "2026-11-20T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 22",
-        "start": "2026-11-21T23:51:56.375625+00:00",
+        "start": "2026-11-21T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 23",
-        "start": "2026-11-22T23:51:56.375625+00:00",
+        "start": "2026-11-22T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 24",
-        "start": "2026-11-23T23:51:56.375625+00:00",
+        "start": "2026-11-23T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 25",
-        "start": "2026-11-24T23:51:56.375625+00:00",
+        "start": "2026-11-24T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 26",
-        "start": "2026-11-25T23:51:56.375625+00:00",
+        "start": "2026-11-25T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 27",
-        "start": "2026-11-26T23:51:56.375625+00:00",
+        "start": "2026-11-26T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 28",
-        "start": "2026-11-27T23:51:56.375625+00:00",
+        "start": "2026-11-27T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 29",
-        "start": "2026-11-28T23:51:56.375625+00:00",
+        "start": "2026-11-28T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Nov 30",
-        "start": "2026-11-29T23:51:56.375625+00:00",
+        "start": "2026-11-29T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Dec 01",
-        "start": "2026-11-30T23:51:56.375625+00:00",
+        "start": "2026-11-30T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Dec 02",
-        "start": "2026-12-01T23:51:56.375625+00:00",
+        "start": "2026-12-01T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Dec 03",
-        "start": "2026-12-02T23:51:56.375625+00:00",
+        "start": "2026-12-02T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
         "label": "Dec 04",
-        "start": "2026-12-03T23:51:56.375625+00:00",
+        "start": "2026-12-03T00:02:14.970457+00:00",
+        "pnl": 0,
+        "trades": 0
+      },
+      {
+        "label": "Dec 05",
+        "start": "2026-12-04T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       }
     ],
     "weekly": [
       {
-        "label": "Sep 18",
-        "start": "2026-09-11T23:51:56.375625+00:00",
+        "label": "Sep 19",
+        "start": "2026-09-12T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Sep 25",
-        "start": "2026-09-18T23:51:56.375625+00:00",
+        "label": "Sep 26",
+        "start": "2026-09-19T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Oct 02",
-        "start": "2026-09-25T23:51:56.375625+00:00",
+        "label": "Oct 03",
+        "start": "2026-09-26T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Oct 09",
-        "start": "2026-10-02T23:51:56.375625+00:00",
+        "label": "Oct 10",
+        "start": "2026-10-03T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Oct 16",
-        "start": "2026-10-09T23:51:56.375625+00:00",
+        "label": "Oct 17",
+        "start": "2026-10-10T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Oct 23",
-        "start": "2026-10-16T23:51:56.375625+00:00",
+        "label": "Oct 24",
+        "start": "2026-10-17T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Oct 30",
-        "start": "2026-10-23T23:51:56.375625+00:00",
+        "label": "Oct 31",
+        "start": "2026-10-24T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Nov 06",
-        "start": "2026-10-30T23:51:56.375625+00:00",
+        "label": "Nov 07",
+        "start": "2026-10-31T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Nov 13",
-        "start": "2026-11-06T23:51:56.375625+00:00",
+        "label": "Nov 14",
+        "start": "2026-11-07T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Nov 20",
-        "start": "2026-11-13T23:51:56.375625+00:00",
+        "label": "Nov 21",
+        "start": "2026-11-14T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Nov 27",
-        "start": "2026-11-20T23:51:56.375625+00:00",
+        "label": "Nov 28",
+        "start": "2026-11-21T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       },
       {
-        "label": "Dec 04",
-        "start": "2026-11-27T23:51:56.375625+00:00",
+        "label": "Dec 05",
+        "start": "2026-11-28T00:02:14.970457+00:00",
         "pnl": 0,
         "trades": 0
       }
@@ -18177,7 +18183,7 @@
   "display": {
     "timeframe": "1d",
     "label": "PAPER TRIAL",
-    "price_as_of": "2026-12-04T00:00:00+00:00",
+    "price_as_of": "2026-12-05T00:00:00+00:00",
     "pnl_default_period": "daily"
   },
   "ops": {
@@ -18216,149 +18222,149 @@
         "symbol": "BTC/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.943399+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.700414+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "ETH/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.954331+00:00",
-        "pattern": "PULLBACK"
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.713060+00:00",
+        "pattern": "MOMENTUM"
       },
       {
         "symbol": "XRP/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.972476+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.731281+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "SOL/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.968906+00:00",
-        "pattern": "PULLBACK"
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.727678+00:00",
+        "pattern": "MOMENTUM"
       },
       {
         "symbol": "ADA/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.919460+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.666018+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "DOGE/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.947190+00:00",
-        "pattern": "PULLBACK"
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.703900+00:00",
+        "pattern": "MOMENTUM"
       },
       {
         "symbol": "AVAX/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.931722+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.689535+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "LINK/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.957969+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.716743+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "BNB/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.939594+00:00",
-        "pattern": "MOMENTUM"
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.696942+00:00",
+        "pattern": "BREAKOUT"
       },
       {
         "symbol": "LTC/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.961566+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.720372+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "DOT/USD",
-        "state": "scan",
-        "reason": "scanned: no setup",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.950771+00:00",
-        "pattern": null
+        "state": "skip",
+        "reason": "bearish signal logged only (long-only bot)",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.707121+00:00",
+        "pattern": "MOMENTUM"
       },
       {
         "symbol": "ATOM/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.927884+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.685720+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "ALGO/USD",
         "state": "blocked",
         "reason": "daily trend not confirmed bullish (higher-timeframe filter)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.923664+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.669908+00:00",
         "pattern": "MOMENTUM"
       },
       {
         "symbol": "BCH/USD",
-        "state": "scan",
-        "reason": "scanned: no setup",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.935787+00:00",
-        "pattern": null
+        "state": "skip",
+        "reason": "bearish signal logged only (long-only bot)",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.693215+00:00",
+        "pattern": "MOMENTUM"
       },
       {
         "symbol": "XTZ/USD",
-        "state": "scan",
-        "reason": "scanned: no setup",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.976092+00:00",
-        "pattern": null
+        "state": "skip",
+        "reason": "bearish signal logged only (long-only bot)",
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.734797+00:00",
+        "pattern": "MOMENTUM"
       },
       {
         "symbol": "SHIB/USD",
         "state": "skip",
         "reason": "bearish signal logged only (long-only bot)",
-        "bar_close": "2026-12-04T00:00:00+00:00",
-        "timestamp": "2026-12-04T00:01:49.965302+00:00",
-        "pattern": "PULLBACK"
+        "bar_close": "2026-12-05T00:00:00+00:00",
+        "timestamp": "2026-12-05T00:02:14.723964+00:00",
+        "pattern": "MOMENTUM"
       }
     ],
     "health": {
       "expected_symbols": 16,
       "latest_bar": {
-        "bar_close": "2026-12-04T00:00:00+00:00",
+        "bar_close": "2026-12-05T00:00:00+00:00",
         "symbols_decided": 16,
         "stale_skips": 0,
         "errors": 0
       },
       "window": {
         "days": 7,
-        "since": "2026-11-27T23:54:04.887405+00:00",
+        "since": "2026-11-28T00:04:23.152700+00:00",
         "events": 32256,
         "stale_skips": 0,
         "errors": 0,
         "unavailable": 0
       },
-      "last_event_at": "2026-12-04T23:51:56.138692+00:00",
-      "last_bar_close": "2026-12-04T00:00:00+00:00",
+      "last_event_at": "2026-12-05T00:02:14.734797+00:00",
+      "last_bar_close": "2026-12-05T00:00:00+00:00",
       "poll_interval_seconds": 300,
       "max_entry_delay_minutes": 60,
       "push_interval_minutes": 60.0
@@ -19278,7 +19284,7 @@
           10000
         ],
         [
-          "2026-12-04T23:51:56.375625+00:00",
+          "2026-12-05T00:02:14.970457+00:00",
           10000,
           10000
         ]
