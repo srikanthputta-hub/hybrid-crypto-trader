@@ -1291,6 +1291,138 @@
       "config_value": null,
       "promoted_at": null,
       "promoted_pr_url": null
+    },
+    {
+      "id": "volume-breakout-55d-20261222-1057",
+      "tested_at": "2026-12-22T11:00:00Z",
+      "name": "Volume-confirmed 55-day breakout",
+      "description": "Volume-confirmed breakout: enter long when close exceeds the highest high of the previous 55 bars AND today's volume exceeds 1.5x the mean volume of the previous 20 bars, while the BTC SMA200 regime is ON; exit when close falls below the lowest low of the previous 20 bars; the engine's 3xATR chandelier is the loss limit. First candidate to use volume (participation) as a feature; the earlier Donchian-style entries were price-only. Code: strategy_pack_run/volume_breakout.py.",
+      "kind": "new_strategy",
+      "based_on": null,
+      "dataset": "kraken_720",
+      "cost_preset": "kraken_T3_taker",
+      "trades": 34,
+      "win_rate_pct": 44.1,
+      "avg_r": 0.21,
+      "avg_r_ci": [
+        -0.16,
+        0.62
+      ],
+      "return_pct": 4.5,
+      "max_dd_pct": -7.4,
+      "sharpe": 0.39,
+      "gates": {
+        "min_100_trades": "FAIL",
+        "avg_r_ci_low_gt_0": "FAIL",
+        "later_30pct_avg_r_gt_0": "PASS",
+        "beats_placebo_90th_pct": "FAIL",
+        "net_return_and_sharpe_gt_buy_hold": "PASS",
+        "overall": "FAIL"
+      },
+      "notes": "SOURCE: the widely used technical-analysis rule that a range breakout needs a volume surge to be trusted (channel/Turtle-style breakouts plus a volume filter; e.g. Investopedia and StockCharts breakout guides). This is this project's OWN daily-bar, long-only implementation of the general idea, NOT a reproduction of any source's system; no claimed result from any source was trusted or used. kraken_T3_taker costs, 200 placebo sims, 70/30 split; parameters a-priori, ONE gated run, no tuning. kraken_720: 34 trades, avg R 0.21 (95% CI -0.16 to 0.62), later-30% avg R 1.719 over 8 trades, placebo return 77.0th / avg R 78.5th pct, exposure 8.6%, window 2025-04-30..2026-10-01, 16 symbols. Gates failed: min_100_trades, avg_r_ci_low_gt_0, beats_placebo_90th_pct. Same-data comparison (kraken_T3_taker) -- unfiltered trend_ensemble: long 682 trades, avg R 0.21, return 154%, maxDD -30.6%, Sharpe 0.62; kraken_720 81 trades, avg R 0.24, return +15.7%, Sharpe 0.83. Time-series momentum (tsmom): long 815 trades, avg R 0.24, return 215%, Sharpe 0.77; kraken_720 109 trades, avg R 0.24, +15.2%, Sharpe 0.79. Equal-weight buy&hold Sharpe: long 0.81, kraken_720 -0.12. It trades rarely (exposure ~6% on the long set), so total return and Sharpe trail the always-invested trend strategies. CAVEATS: survivorship-biased universe; kraken_720 has only 34 trades; new_strategy -> leaderboard-only, never promotable, not wired into src/.",
+      "config_key": null,
+      "config_value": null,
+      "promoted_at": null,
+      "promoted_pr_url": null
+    },
+    {
+      "id": "volume-breakout-55d-20261222-1057",
+      "tested_at": "2026-12-22T11:00:00Z",
+      "name": "Volume-confirmed 55-day breakout",
+      "description": "Volume-confirmed breakout: enter long when close exceeds the highest high of the previous 55 bars AND today's volume exceeds 1.5x the mean volume of the previous 20 bars, while the BTC SMA200 regime is ON; exit when close falls below the lowest low of the previous 20 bars; the engine's 3xATR chandelier is the loss limit. First candidate to use volume (participation) as a feature; the earlier Donchian-style entries were price-only. Code: strategy_pack_run/volume_breakout.py.",
+      "kind": "new_strategy",
+      "based_on": null,
+      "dataset": "long",
+      "cost_preset": "kraken_T3_taker",
+      "trades": 219,
+      "win_rate_pct": 48.4,
+      "avg_r": 0.51,
+      "avg_r_ci": [
+        0.24,
+        0.81
+      ],
+      "return_pct": 111.0,
+      "max_dd_pct": -15.7,
+      "sharpe": 0.67,
+      "gates": {
+        "min_100_trades": "PASS",
+        "avg_r_ci_low_gt_0": "PASS",
+        "later_30pct_avg_r_gt_0": "PASS",
+        "beats_placebo_90th_pct": "PASS",
+        "net_return_and_sharpe_gt_buy_hold": "FAIL",
+        "overall": "FAIL"
+      },
+      "notes": "SOURCE: the widely used technical-analysis rule that a range breakout needs a volume surge to be trusted (channel/Turtle-style breakouts plus a volume filter; e.g. Investopedia and StockCharts breakout guides). This is this project's OWN daily-bar, long-only implementation of the general idea, NOT a reproduction of any source's system; no claimed result from any source was trusted or used. kraken_T3_taker costs, 200 placebo sims, 70/30 split; parameters a-priori, ONE gated run, no tuning. long: 219 trades, avg R 0.51 (95% CI 0.24 to 0.81), later-30% avg R 0.825 over 82 trades, placebo return 99.0th / avg R 100.0th pct, exposure 5.7%, window 2016-02-05..2026-10-01, 16 symbols. Gates failed: net_return_and_sharpe_gt_buy_hold. Same-data comparison (kraken_T3_taker) -- unfiltered trend_ensemble: long 682 trades, avg R 0.21, return 154%, maxDD -30.6%, Sharpe 0.62; kraken_720 81 trades, avg R 0.24, return +15.7%, Sharpe 0.83. Time-series momentum (tsmom): long 815 trades, avg R 0.24, return 215%, Sharpe 0.77; kraken_720 109 trades, avg R 0.24, +15.2%, Sharpe 0.79. Equal-weight buy&hold Sharpe: long 0.81, kraken_720 -0.12. It trades rarely (exposure ~6% on the long set), so total return and Sharpe trail the always-invested trend strategies. CAVEATS: survivorship-biased universe; kraken_720 has only 34 trades; new_strategy -> leaderboard-only, never promotable, not wired into src/.",
+      "config_key": null,
+      "config_value": null,
+      "promoted_at": null,
+      "promoted_pr_url": null
+    },
+    {
+      "id": "lowvol-trend-rotation-20261222-1057",
+      "tested_at": "2026-12-22T11:00:00Z",
+      "name": "Low-volatility trend rotation",
+      "description": "Low-volatility trend rotation: every 7 bars, among symbols in an uptrend (close above own SMA100) rank by trailing 30-bar realized volatility of daily returns, lowest first; ENTER the 4 calmest while the BTC SMA200 regime is ON; release a held symbol at a rebalance once it leaves the calmest 8 or loses its uptrend; the engine's 3xATR chandelier is the loss limit. Ranks coins by how CALM they are, which no earlier candidate did. Code: strategy_pack_run/lowvol_trend.py.",
+      "kind": "new_strategy",
+      "based_on": null,
+      "dataset": "kraken_720",
+      "cost_preset": "kraken_T3_taker",
+      "trades": 43,
+      "win_rate_pct": 44.2,
+      "avg_r": 0.45,
+      "avg_r_ci": [
+        0.04,
+        0.89
+      ],
+      "return_pct": 14.6,
+      "max_dd_pct": -6.1,
+      "sharpe": 1.15,
+      "gates": {
+        "min_100_trades": "FAIL",
+        "avg_r_ci_low_gt_0": "PASS",
+        "later_30pct_avg_r_gt_0": "PASS",
+        "beats_placebo_90th_pct": "PASS",
+        "net_return_and_sharpe_gt_buy_hold": "PASS",
+        "overall": "FAIL"
+      },
+      "notes": "SOURCE: the low-volatility ('betting against beta') anomaly literature -- Frazzini & Pedersen, 'Betting Against Beta' (2014) and Baker, Bradley & Wurgler, 'Benchmarks as Limits to Arbitrage: Understanding the Low-Volatility Anomaly' (2011). This is this project's OWN long-only, daily-bar crypto implementation of the general idea, NOT a reproduction of any paper's system; none of their reported results were trusted or used. kraken_T3_taker costs, 200 placebo sims, 70/30 split; parameters a-priori, ONE gated run, no tuning. kraken_720: 43 trades, avg R 0.45 (95% CI 0.04 to 0.89), later-30% avg R 1.148 over 7 trades, placebo return 90.5th / avg R 92.5th pct, exposure 10.4%, window 2025-04-30..2026-10-01, 16 symbols. Gates failed: min_100_trades. Same-data comparison (kraken_T3_taker) -- unfiltered trend_ensemble: long 682 trades, avg R 0.21, return 154%, maxDD -30.6%, Sharpe 0.62; kraken_720 81 trades, avg R 0.24, return +15.7%, Sharpe 0.83. Time-series momentum (tsmom): long 815 trades, avg R 0.24, return 215%, Sharpe 0.77; kraken_720 109 trades, avg R 0.24, +15.2%, Sharpe 0.79. Equal-weight buy&hold Sharpe: long 0.81, kraken_720 -0.12. Post-hoc sensitivity (NOT used to pick parameters; gated numbers above are the single a-priori run): neighbouring settings (top_k 3/6, vol_len 20/60, trend_len 50/150, rebalance 3/14 bars) on the long set all keep avg R 0.26-0.40 with CI low > 0 (0.14-0.20) and Sharpe 0.76-0.95; on kraken_720 (~43 trades) results are noisier (avg R 0.06-0.45, CI low -0.21 to 0.08). CAVEATS: universe is today's 16 surviving coins (survivorship bias flatters low-volatility selection in particular), kraken_720 has <100 trades so that dataset cannot pass the trade-count gate, and this is a new_strategy: leaderboard-only, NEVER eligible for the promotion step, and it is not wired into src/. A human decides whether it deserves a pre-registered out-of-sample study before any use.",
+      "config_key": null,
+      "config_value": null,
+      "promoted_at": null,
+      "promoted_pr_url": null
+    },
+    {
+      "id": "lowvol-trend-rotation-20261222-1057",
+      "tested_at": "2026-12-22T11:00:00Z",
+      "name": "Low-volatility trend rotation",
+      "description": "Low-volatility trend rotation: every 7 bars, among symbols in an uptrend (close above own SMA100) rank by trailing 30-bar realized volatility of daily returns, lowest first; ENTER the 4 calmest while the BTC SMA200 regime is ON; release a held symbol at a rebalance once it leaves the calmest 8 or loses its uptrend; the engine's 3xATR chandelier is the loss limit. Ranks coins by how CALM they are, which no earlier candidate did. Code: strategy_pack_run/lowvol_trend.py.",
+      "kind": "new_strategy",
+      "based_on": null,
+      "dataset": "long",
+      "cost_preset": "kraken_T3_taker",
+      "trades": 369,
+      "win_rate_pct": 38.5,
+      "avg_r": 0.4,
+      "avg_r_ci": [
+        0.21,
+        0.62
+      ],
+      "return_pct": 170.7,
+      "max_dd_pct": -15.3,
+      "sharpe": 0.91,
+      "gates": {
+        "min_100_trades": "PASS",
+        "avg_r_ci_low_gt_0": "PASS",
+        "later_30pct_avg_r_gt_0": "PASS",
+        "beats_placebo_90th_pct": "PASS",
+        "net_return_and_sharpe_gt_buy_hold": "PASS",
+        "overall": "PASS"
+      },
+      "notes": "SOURCE: the low-volatility ('betting against beta') anomaly literature -- Frazzini & Pedersen, 'Betting Against Beta' (2014) and Baker, Bradley & Wurgler, 'Benchmarks as Limits to Arbitrage: Understanding the Low-Volatility Anomaly' (2011). This is this project's OWN long-only, daily-bar crypto implementation of the general idea, NOT a reproduction of any paper's system; none of their reported results were trusted or used. kraken_T3_taker costs, 200 placebo sims, 70/30 split; parameters a-priori, ONE gated run, no tuning. long: 369 trades, avg R 0.4 (95% CI 0.21 to 0.62), later-30% avg R 0.491 over 143 trades, placebo return 100.0th / avg R 100.0th pct, exposure 8.7%, window 2016-02-05..2026-10-01, 16 symbols. Overall PASS (all 5 gates). Same-data comparison (kraken_T3_taker) -- unfiltered trend_ensemble: long 682 trades, avg R 0.21, return 154%, maxDD -30.6%, Sharpe 0.62; kraken_720 81 trades, avg R 0.24, return +15.7%, Sharpe 0.83. Time-series momentum (tsmom): long 815 trades, avg R 0.24, return 215%, Sharpe 0.77; kraken_720 109 trades, avg R 0.24, +15.2%, Sharpe 0.79. Equal-weight buy&hold Sharpe: long 0.81, kraken_720 -0.12. Post-hoc sensitivity (NOT used to pick parameters; gated numbers above are the single a-priori run): neighbouring settings (top_k 3/6, vol_len 20/60, trend_len 50/150, rebalance 3/14 bars) on the long set all keep avg R 0.26-0.40 with CI low > 0 (0.14-0.20) and Sharpe 0.76-0.95; on kraken_720 (~43 trades) results are noisier (avg R 0.06-0.45, CI low -0.21 to 0.08). CAVEATS: universe is today's 16 surviving coins (survivorship bias flatters low-volatility selection in particular), kraken_720 has <100 trades so that dataset cannot pass the trade-count gate, and this is a new_strategy: leaderboard-only, NEVER eligible for the promotion step, and it is not wired into src/. A human decides whether it deserves a pre-registered out-of-sample study before any use.",
+      "config_key": null,
+      "config_value": null,
+      "promoted_at": null,
+      "promoted_pr_url": null
     }
   ]
 }
