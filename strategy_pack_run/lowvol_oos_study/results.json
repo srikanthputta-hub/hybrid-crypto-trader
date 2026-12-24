@@ -1,0 +1,83 @@
+{
+ "protocol": "docs/lowvol_trend_oos_study.md",
+ "fetched_utc": "2026-12-24T12:43:17Z",
+ "T1": {
+  "last_bar": "2026-12-24",
+  "lowvol_trend": {
+   "scored_trades": 8,
+   "avg_R": -0.682,
+   "avg_R_ci": [
+    -0.81,
+    -0.56
+   ],
+   "window_return_pct": -6.21,
+   "window_max_dd_pct": -7.55,
+   "open_positions_at_end": null,
+   "regime_on_days": 43,
+   "window_days": 85
+  },
+  "trend_ensemble": {
+   "scored_trades": 18,
+   "avg_R": -0.589,
+   "avg_R_ci": [
+    -0.65,
+    -0.53
+   ],
+   "window_return_pct": -8.26,
+   "window_max_dd_pct": -9.43,
+   "open_positions_at_end": null,
+   "regime_on_days": 43,
+   "window_days": 85
+  },
+  "btc_buy_hold_window_return_pct": -43.8,
+  "verdict": "UNINFORMATIVE"
+ },
+ "T2": {
+  "n_symbols_fetched": 652,
+  "n_symbols_ever_entered": 20,
+  "window": "2025-07-23..2026-12-24",
+  "btc_buy_hold": {
+   "total_return_pct": -60.8,
+   "sharpe": -1.19
+  },
+  "kraken_T3_taker": {
+   "trades": 51,
+   "avg_R": -0.131,
+   "avg_R_ci": [
+    -0.364,
+    0.145
+   ],
+   "return_pct": -4.1,
+   "max_dd_pct": -7.6,
+   "sharpe": -0.36,
+   "exposure_pct": 8.7
+  },
+  "kraken_T1_taker": {
+   "trades": 51,
+   "avg_R": -0.201,
+   "avg_R_ci": [
+    -0.436,
+    0.075
+   ],
+   "return_pct": -6.4,
+   "max_dd_pct": -9.0,
+   "sharpe": -0.59,
+   "exposure_pct": 8.7
+  },
+  "gates": {
+   "min_100_trades": "FAIL",
+   "primary_avg_r_ci_low_gt_0": "FAIL",
+   "later_30pct_avg_r_gt_0": "FAIL",
+   "placebo_ge_90th_both": "FAIL",
+   "net_return_gt_0_and_sharpe_gt_btc_buy_hold": "FAIL",
+   "stress_avg_r_ci_low_gt_0": "FAIL"
+  },
+  "extra": {
+   "later30_trades": 22,
+   "later30_avg_R": -0.049,
+   "placebo_return_pct": 58.5,
+   "placebo_avgR_pct": 46.5
+  },
+  "verdict": "INCONCLUSIVE"
+ }
+}
