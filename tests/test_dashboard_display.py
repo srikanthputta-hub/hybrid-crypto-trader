@@ -97,6 +97,13 @@ def recent_activity(minutes_ago: int) -> list[dict]:
 
 
 def export_pair(tmp_path, monkeypatch, timeframe: str, label, minutes_ago: int):
+    # Hermetic leaderboard: the export reads scripts/backtest_summary.json, and the Routine keeps appending entries dated
+    # after this test's fixed clock (NOW), which would flip the Backtester card to "working" and break the comparison.
+    summary = tmp_path / "backtest_summary.json"
+    summary.write_text(json.dumps({"candidates": [{"id": "fixture", "name": "fixture", "dataset": "long", "tested_at": "2026-09-01T00:00:00Z",
+                                                   "gates": {"overall": "FAIL"}, "promoted_at": None}]}))
+    for module in (old, new):
+        monkeypatch.setattr(module, "BACKTEST_SUMMARY_PATH", summary)
     audit = tmp_path / "audit.jsonl"
     write_events(audit, recent_activity(minutes_ago))
     _snapshot(tmp_path / "snapshot.json", "1d" if timeframe == "1d" else "1h")
