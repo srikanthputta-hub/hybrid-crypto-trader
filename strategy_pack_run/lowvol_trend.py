@@ -34,12 +34,26 @@ class LowVolParams:
     atr_len: int = 14
 
 
-def build_lowvol_trend(raw: dict[str, pd.DataFrame], regime: pd.Series, p: LowVolParams = LowVolParams()) -> dict[str, pd.DataFrame]:
+def liquidity_eligible(raw: dict[str, pd.DataFrame], floor_usd: float = 1_000_000.0, window: int = 30) -> pd.DataFrame:
+    """Point-in-time liquidity mask (pre-registered in docs/lowvol_trend_oos_study.md): eligible at bar t when the MEDIAN of
+    close x volume over bars t-window+1..t (all closed at or before t) is at least floor_usd and the symbol has `window`
+    bars of history. Uses only data up to t, so it adds no look-ahead."""
+    idx = pd.DatetimeIndex(sorted(set().union(*[f.index for f in raw.values()])))
+    dv = pd.DataFrame({s: (raw[s]["close"] * raw[s]["volume"]).reindex(idx) for s in raw})
+    return (dv.rolling(window, min_periods=window).median() >= floor_usd).fillna(False)
+
+
+def build_lowvol_trend(raw: dict[str, pd.DataFrame], regime: pd.Series, p: LowVolParams = LowVolParams(),
+                       eligible: pd.DataFrame | None = None) -> dict[str, pd.DataFrame]:
+    """`eligible` (optional, default None = no filter, results unchanged): bool frame (index = calendar, columns = symbols);
+    only eligible symbols are ranked and entered, and a held symbol that is no longer eligible is released at the next rebalance."""
     idx = pd.DatetimeIndex(sorted(set().union(*[f.index for f in raw.values()])))
     syms = list(raw)
     close = pd.DataFrame({s: raw[s]["close"].reindex(idx) for s in syms})
     vol = close.pct_change(fill_method=None).rolling(p.vol_len).std()
     up = close > close.rolling(p.trend_len).mean()
+    if eligible is not None:
+        up = up & eligible.reindex(index=idx, columns=syms).fillna(False).astype(bool)
     vol_up = vol.where(up)                                       # only uptrend symbols are ranked
     rk = vol_up.rank(axis=1, ascending=True, method="first")     # 1 = calmest uptrend symbol that bar
     reb = pd.Series((np.arange(len(idx)) % p.rebalance_every) == 0, index=idx)
